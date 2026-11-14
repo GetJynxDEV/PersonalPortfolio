@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shann Stephen P. Enciso | Game Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Shann Stephen P. Enciso, a game developer from Jose Rizal University building engaging, immersive games." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Lexend:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Apply saved theme before paint so there is no flash -->
+  <script>
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="nav-btn" href="#home" data-section="home" aria-label="Home">
+        <img class="st-normal" src="assets/nav/home-normal.png" alt="" />
+        <img class="st-hover" src="assets/nav/home-hover.png" alt="" />
+        <img class="st-selected" src="assets/nav/home-selected.png" alt="" />
+      </a>
+      <a class="nav-btn" href="#about" data-section="about" aria-label="About">
+        <img class="st-normal" src="assets/nav/about-normal.png" alt="" />
+        <img class="st-hover" src="assets/nav/about-hover.png" alt="" />
+        <img class="st-selected" src="assets/nav/about-selected.png" alt="" />
+      </a>
+      <a class="nav-btn" href="#projects" data-section="projects" aria-label="Projects">
+        <img class="st-normal" src="assets/nav/projects-normal.png" alt="" />
+        <img class="st-hover" src="assets/nav/projects-hover.png" alt="" />
+        <img class="st-selected" src="assets/nav/projects-selected.png" alt="" />
+      </a>
+    </nav>
+    <img class="header-line" src="assets/ui/header-line.png" alt="" aria-hidden="true" />
+  </header>
+
+  <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+  </button>
+
+  <main>
+    <!-- ============ HOME ============ -->
+    <section id="home" class="section hero">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="hero-name">Shann Stephen P. Enciso</h1>
+        <p class="hero-role">Game Developer</p>
+        <p class="hero-intro">
+          I design fun, innovative mechanics and build thrilling, immersive worlds,
+          taking every idea from concept to a fully playtested game.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-hidden="true">
+        <img class="art art-1" src="assets/projects/buried-trials.png" alt="" />
+        <img class="art art-2" src="assets/projects/isla-ng-alamat.png" alt="" />
+        <img class="art art-3" src="assets/projects/chorebound.png" alt="" />
+      </div>
+    </section>
+
+    <img class="divider reveal" src="assets/ui/divider.png" alt="" aria-hidden="true" />
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section about">
+      <h2 class="section-title reveal">About</h2>
+
+      <article class="card card-wide reveal">
+        <h3 class="card-title">
+          <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="9"/><path d="M6 44v-2a18 18 0 0 1 36 0v2z"/></svg>
+          About Me
+        </h3>
+        <p>
+          I am a dedicated Game Developer driven by a passion for crafting engaging experiences, whether that means
+          designing fun, innovative mechanics or building thrilling, immersive worlds. For me, taking ideas from concept
+          to execution and thoroughly playtesting them is the best part of game development. Outside of coding and
+          design, I spend my free time livestreaming video games, often broadcasting my playtesting sessions to share
+          the breakdown of different game mechanics live.
+        </p>
+      </article>
+
+      <article class="card card-wide reveal">
+        <h3 class="card-title">
+          <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="3"/><path d="M15 20l6 4-6 4M25 29h8"/></svg>
+          Skills &amp; Tools
+        </h3>
+        <div class="skill-groups">
+          <div>
+            <h4>Skills</h4>
+            <ul class="chips">
+              <li>Game Design</li><li>Gameplay Programming</li><li>Playtesting</li><li>Level Design</li>
+              <li>Video Editing</li><li>Photography</li><li>Esports Event Operations</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Tools</h4>
+            <ul class="chips">
+              <li>Unity</li><li>C#</li><li>Figma</li><li>GitHub</li><li>itch.io</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <div class="about-grid">
+        <article class="card reveal">
+          <h3 class="card-title">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-5-3-11-4-18-3v28c7-1 13 0 18 3 5-3 11-4 18-3V9c-7-1-13 0-18 3zM24 12v28"/></svg>
+            Education
+          </h3>
+          <ol class="timeline">
+            <li>
+              <span class="tl-date">2022 - 2027</span>
+              <h4>Jose Rizal University</h4>
+              <p class="tl-sub">Bachelor of Science in Entertainment and Multimedia Computing, Major in Game Development</p>
+              <ul>
+                <li>Rizalian Esports League (REL)
+                  <ul><li>President 2026-2027</li><li>Esports Assistant 2025-2026</li><li>Esports Player 2023-2025</li></ul>
+                </li>
+                <li>Multimedia, Animation, and Games Innovation Circle (MAGIC)
+                  <ul><li>Game Activity Committee Head 2025-2027</li></ul>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <span class="tl-date">2018 - 2020</span>
+              <h4>AMA University</h4>
+              <p class="tl-sub">Senior High School, TVL Computer Programming</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="card reveal">
+          <h3 class="card-title">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l5.6 11.9 13 1.6-9.6 9 2.5 12.9L24 34l-11.5 6.4L15 27.5l-9.6-9 13-1.6z"/></svg>
+            Highlights
+          </h3>
+          <ol class="timeline">
+            <li>
+              <h4>Valorant Campus Circuit Split 2</h4>
+              <span class="tl-date">October 2026</span>
+              <ul><li>Tournament Organizer &amp; Head of League Operations</li></ul>
+            </li>
+            <li>
+              <h4>PGDX (Philippine Game Dev Expo)</h4>
+              <span class="tl-date">July 2026</span>
+              <ul><li>Featured Developer, Invited Game Showcase</li></ul>
+            </li>
+            <li>
+              <h4>Game Dev Summit 2026</h4>
+              <span class="tl-date">February 2026</span>
+              <ul><li>Volunteer Staff, Registration &amp; Activity Marshal</li></ul>
+            </li>
+            <li>
+              <h4>Game Dev Summit 2025</h4>
+              <span class="tl-date">February 2025</span>
+              <ul><li>Volunteer Staff, Registration &amp; Activity Marshal</li></ul>
+            </li>
+          </ol>
+        </article>
+      </div>
+
+      <article class="card card-wide reveal">
+        <h3 class="card-title">
+          <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="14" width="38" height="26" rx="3"/><path d="M17 14v-4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M5 25h38M21 25v4h6v-4"/></svg>
+          Experience
+        </h3>
+        <ol class="timeline">
+          <li>
+            <span class="tl-date">August 2026 - October 2026</span>
+            <h4>Video Editor</h4>
+            <p class="tl-sub">Dagggy Advertising</p>
+            <ul>
+              <li><strong>Produced and Edited Short-Form Video Content:</strong> Managed the end-to-end video editing pipeline for high-engagement short reels to maximize viewer retention and audience reach.</li>
+              <li><strong>Designed Creative Thumbnail Assets:</strong> Developed eye-catching, custom thumbnails tailored for short-form video platforms to drive higher click-through rates.</li>
+              <li><strong>Captured Commercial Videography:</strong> Filmed professional footage optimized specifically for dynamic short-reel formats and client branding requirements.</li>
+              <li><strong>Provided Professional Photography Services:</strong> Conducted on-site and commercial photo shoots to highlight clients' business offerings, products, and brand identities.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="tl-date">May 2026 - July 2026</span>
+            <h4>Virtual Assistant</h4>
+            <p class="tl-sub">Avid Pubsuite UK</p>
+            <ul>
+              <li><strong>Analyzed &amp; Refined Regional Media Profiles:</strong> Evaluated UK and AU websites and digital platforms to ensure audience reach, engagement metrics, and profile data remain accurate and data-driven.</li>
+              <li><strong>Applied Standardized Data Rulesets:</strong> Implemented strict guidelines for market segmentation, advertiser alignment, and geographic hierarchy to maintain profile consistency.</li>
+              <li><strong>Optimized Brand Positioning:</strong> Strategic alignment of media profiles to maximize brand visibility and connect advertisers directly with target demographics.</li>
+            </ul>
+          </li>
+        </ol>
+      </article>
+    </section>
+
+    <img class="divider reveal" src="assets/ui/divider.png" alt="" aria-hidden="true" />
+
+    <!-- ============ PROJECTS ============ -->
+    <!-- To add a project: copy one <article class="project"> block and change the image, title and text. -->
+    <section id="projects" class="section projects">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="project-thumb"><img src="assets/projects/buried-trials.png" alt="Buried Trials cover art: a lone explorer with a torch in an underground ruin" loading="lazy" /></div>
+          <div class="project-body">
+            <h3>Buried Trials</h3>
+            <p>A torch-lit descent through ancient underground ruins, where every corridor hides a new trial. Released on itch.io.</p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-thumb"><img src="assets/projects/chorebound.png" alt="ChoreBound pixel-art logo with a witch hat and broom" loading="lazy" /></div>
+          <div class="project-body">
+            <h3>ChoreBound</h3>
+            <p>A pixel-art game that turns household chores into a magical adventure, complete with witch hats and flying brooms.</p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-thumb"><img src="assets/projects/contractus-facade.png" alt="Contractus Facade title over a pixel-art mansion in a forest" loading="lazy" /></div>
+          <div class="project-body">
+            <h3>Contractus Facade</h3>
+            <p>A top-down pixel-art story set around a mysterious mansion in the woods, where nothing is quite what it seems.</p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-thumb"><img src="assets/projects/isla-ng-alamat.png" alt="Pixel-art character in a salakot hat beside a campfire" loading="lazy" /></div>
+          <div class="project-body">
+            <h3>Isla ng Alamat</h3>
+            <p>An island adventure inspired by Philippine folklore and legends, told through charming pixel art.</p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-thumb"><img src="assets/projects/animals-rock-paper.png" alt="Animals Rock Paper logo over a sunset forest" loading="lazy" /></div>
+          <div class="project-body">
+            <h3>Animals Rock Paper</h3>
+            <p>A colorful twist on rock-paper-scissors where animals face off in quick, competitive rounds.</p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-thumb"><img src="assets/projects/infuence.png" alt="Infuence key art: pixel-art close-up of a frightened face" loading="lazy" /></div>
+          <div class="project-body">
+            <h3>Infuence</h3>
+            <p>A pixel-art psychological horror experience that pulls you into a tense, unsettling story.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <img class="divider reveal" src="assets/ui/divider.png" alt="" aria-hidden="true" />
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <h2 class="section-title reveal">Contact</h2>
+      <div class="card card-wide contact-card reveal">
+        <p class="contact-lead">Have a project, a game jam, or an event in mind? Let's talk.</p>
+        <a class="contact-email" href="mailto:GetJynxDEV@gmail.com">GetJynxDEV@gmail.com</a>
+        <ul class="socials">
+          <li><a href="https://www.facebook.com/GetJynxDEV" target="_blank" rel="noopener" aria-label="Facebook"><img src="assets/icons/facebook.png" alt="" /></a></li>
+          <li><a href="https://github.com/GetJynxDEV" target="_blank" rel="noopener" aria-label="GitHub"><img src="assets/icons/github.png" alt="" /></a></li>
+          <li><a href="https://www.linkedin.com/in/shannstephenenciso/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="assets/icons/linkedin.png" alt="" /></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img class="header-line" src="assets/ui/header-line.png" alt="" aria-hidden="true" />
+    <p>&copy; <span id="year">2026</span> Shann Stephen P. Enciso. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
