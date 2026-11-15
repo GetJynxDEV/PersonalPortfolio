@@ -56,3 +56,16 @@
   const y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 })();
+
+// ---------- Steam games row: arrow buttons + drag to scroll ----------
+(function () {
+  const track = document.querySelector(".steam-track");
+  if (!track) return;
+  document.querySelectorAll(".steam-arrow").forEach((btn) => {
+    btn.addEventListener("click", () => track.scrollBy({ left: Number(btn.dataset.dir) * track.clientWidth * 0.8, behavior: "smooth" }));
+  });
+  let down = false, startX = 0, startLeft = 0;
+  track.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse") return; down = true; startX = e.clientX; startLeft = track.scrollLeft; track.classList.add("dragging"); });
+  window.addEventListener("pointermove", (e) => { if (down) track.scrollLeft = startLeft - (e.clientX - startX); });
+  window.addEventListener("pointerup", () => { if (down) { down = false; track.classList.remove("dragging"); } });
+})();
