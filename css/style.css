@@ -168,16 +168,6 @@ main { width: min(var(--max), 100% - 40px); margin-inline: auto; }
 .card-icon { width: 1.1em; height: 1.1em; flex: none; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 
-.skill-groups { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
-.skill-groups h4 { font-family: var(--sans); font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.9rem; color: var(--card-muted); margin-bottom: 12px; }
-.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-.chips li {
-  font-family: var(--sans); font-size: 0.92rem;
-  border: 1.5px solid var(--card-ink); border-radius: 999px; padding: 6px 14px;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-.chips li:hover { background: var(--card-ink); color: var(--card); }
-
 /* Timeline (white rail + dots, like the design) */
 .timeline { list-style: none; margin: 0; padding: 0 0 0 34px; position: relative; }
 .timeline::before { content: ""; position: absolute; left: 8px; top: 6px; bottom: 6px; width: 3px; background: var(--card-ink); border-radius: 2px; }
@@ -253,7 +243,6 @@ main { width: min(var(--max), 100% - 40px); margin-inline: auto; }
   .hero-intro { margin-inline: auto; }
   .hero-actions { justify-content: center; }
   .hero-art { height: 300px; max-width: 420px; width: 100%; margin: 0 auto; }
-  .skill-groups { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .project-grid { grid-template-columns: 1fr; }
@@ -363,3 +352,39 @@ main { width: min(var(--max), 100% - 40px); margin-inline: auto; }
 @media (max-width: 760px) {
   .project-featured { grid-template-columns: 1fr; }
 }
+
+/* ---------- Skills cards ---------- */
+.skills, .tech { min-width: 0; padding-top: 12px; }
+.block-title { font-family: "Michroma", var(--sans); font-size: clamp(1.4rem, 3.5vw, 2.2rem); text-transform: uppercase; text-align: center; margin-bottom: 24px; }
+.skill-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.skill-card {
+  background: var(--card); color: var(--card-ink); border: 3px solid var(--card-border); border-radius: 18px;
+  padding: 28px 22px; text-align: center; display: grid; justify-items: center; align-content: start; gap: 16px;
+  box-shadow: var(--shadow); transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.skill-card:hover { transform: translateY(-6px); border-color: #b04cff; box-shadow: 0 0 26px -4px rgba(176, 76, 255, 0.6); }
+.skill-card h4 { font-family: "Michroma", var(--sans); font-size: 0.95rem; line-height: 1.5; text-transform: uppercase; }
+.skill-icon { width: 64px; height: 64px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.25s ease; }
+.skill-card:hover .skill-icon { transform: scale(1.12) rotate(-5deg); }
+.skill-card p { margin: 0; font-size: 0.95rem; color: var(--card-muted); }
+
+/* ---------- Tech Stack carousel (the list is repeated once so the loop is seamless) ---------- */
+.marquee {
+  overflow: hidden; background: var(--card); border: 3px solid var(--card-border); border-radius: 18px; padding: 24px 0; box-shadow: var(--shadow);
+}
+.marquee-track { display: flex; width: max-content; animation: marquee 55s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.marquee li { width: 150px; display: grid; justify-items: center; gap: 12px; color: var(--card-muted); font-family: var(--sans); font-size: 0.82rem; }
+.marquee li img { width: 52px; height: 52px; object-fit: contain; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (max-width: 960px) { .skill-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .skill-grid { grid-template-columns: 1fr; } .marquee li { width: 112px; } }
+@media (prefers-reduced-motion: reduce) {
+  .marquee ul[aria-hidden] { display: none; }
+  .marquee-track, .marquee ul { width: 100%; }
+  .marquee ul { flex-wrap: wrap; justify-content: center; row-gap: 22px; }
+}
+
+.footer-email { font-size: 1rem; text-underline-offset: 4px; }
+.footer-email:hover { color: var(--ink); }
